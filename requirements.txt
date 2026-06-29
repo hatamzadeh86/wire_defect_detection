@@ -1,0 +1,12 @@
+torch
+torchvision
+onnx
+onnxruntime
+fastapi
+uvicorn
+gradio
+python-multipart
+numpy
+Pillow
+requests
+python-dotenv
